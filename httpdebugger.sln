@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "httpdebugger", "httpdebugger\httpdebugger.csproj", "{456842F3-AF0E-4BCA-82A5-B0703D3B906A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{456842F3-AF0E-4BCA-82A5-B0703D3B906A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{456842F3-AF0E-4BCA-82A5-B0703D3B906A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{456842F3-AF0E-4BCA-82A5-B0703D3B906A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{456842F3-AF0E-4BCA-82A5-B0703D3B906A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD8966DC-4DC6-44A5-B0DD-C94E33A8334B}
+	EndGlobalSection
+EndGlobal
